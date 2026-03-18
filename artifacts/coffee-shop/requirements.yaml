@@ -1,0 +1,25 @@
+packages:
+  "framer-motion": "For premium scroll animations, floating elements, and page transitions"
+  "clsx": "Utility for constructing className strings conditionally"
+  "tailwind-merge": "Utility for merging tailwind classes without style conflicts"
+  "lucide-react": "For beautiful consistent icons"
+
+images:
+  - path: "artifacts/coffee-shop/public/images/hero-bg.png"
+    description: "Dark, moody, macro shot of rich dark roasted espresso beans with subtle warm dramatic lighting and a very slight golden rim light"
+    aspect_ratio: "16:9"
+  - path: "artifacts/coffee-shop/public/images/latte-base.png"
+    description: "Top-down view of a pristine, white ceramic coffee cup filled with perfectly steamed white milk foam, sitting on a dark wooden table, realistic lighting, perfect for adding an overlay on top"
+    aspect_ratio: "1:1"
+  - path: "artifacts/coffee-shop/public/images/about-cafe.png"
+    description: "Warm, luxurious, dimly lit cafe interior with rich dark wood, leather seating, glowing warm pendant lights, and a gleaming gold espresso machine in the background"
+    aspect_ratio: "16:9"
+  - path: "artifacts/coffee-shop/public/images/logo.png"
+    description: "Minimalist, elegant, luxury coffee shop logo mark featuring a stylized geometric coffee bean and steam in metallic gold color on a purely transparent background"
+    aspect_ratio: "1:1"
+
+notes:
+  - This is a frontend-only static experience showcasing a 3D latte art printer.
+  - Cart state is managed locally via React Context.
+  - Scroll animations rely heavily on Framer Motion for a premium feel.
+  - Image blending (mix-blend-mode) is used to simulate the coffee powder printing effect.
